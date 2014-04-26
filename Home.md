@@ -17,6 +17,7 @@
     * Reporting Frequency (every 3 minutes)
     * Authentication (username)
     * Start on boot
+    * Stop reporting when battery is below (15%)
     * Advanced
       * api url (wss://)
     * Sensors
