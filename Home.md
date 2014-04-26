@@ -12,3 +12,14 @@
   * Websockets + ssl
   * OpenStreetMap
   * New activity schema / sync
+
+  * Settings
+    * Reporting Frequency (every 3 minutes)
+    * Authentication (username)
+    * Start on boot
+    * Advanced
+      * api url (wss://)
+    * Sensors
+      * Use GPS
+      * Use Android Cell/Wifi
+      * Use Custom wifi
