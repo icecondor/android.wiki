@@ -28,5 +28,5 @@
       * api url (wss://)
     * Sensors
       * Use GPS
-      * Use Android Cell/Wifi
-      * Use Custom wifi
+      * Use Android Cell tower and/or Wifi
+      * Use Custom wifi (geomena, mozilla locations)
