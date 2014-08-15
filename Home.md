@@ -8,11 +8,17 @@
   * sync lists (of fences, friends, etc)
 
 ## Rebuild (April 2014)
+
+### Features
   * appcompat v7
   * Websockets + ssl
   * OpenStreetMap
   * New activity schema / sync
 
+### Screens
+  * Activity Log
+  * Map
+  * Friends
   * Settings
     * Reporting Frequency (every 3 minutes)
     * Authentication (username)
