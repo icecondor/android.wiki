@@ -2,6 +2,7 @@
   * larger variety of messages sent to server
     * config change
     * wifi scan
+    * app background start / stop
   * receive push messages (notices)
   * friend icon scaling for hires phones
   * WebSocket SSL
@@ -30,3 +31,4 @@
       * Use GPS
       * Use Android Cell tower and/or Wifi
       * Use Custom wifi (geomena, mozilla locations)
+  * Widget On/Off
