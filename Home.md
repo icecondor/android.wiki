@@ -10,16 +10,12 @@
 
 ## Rebuild (April 2014)
 
-### Features
-  * appcompat v7
-  * Websockets + ssl
-  * OpenStreetMap
-  * New activity schema / sync
-
 ### Screens
   * Activity Log
   * Map
   * Friends
+    * Add friend
+    * Alert the next time this friend leaves or settles at a location
   * Settings
     * Reporting Frequency (every 3 minutes)
     * Authentication (username)
