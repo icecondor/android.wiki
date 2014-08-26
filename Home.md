@@ -20,7 +20,7 @@
     * Add friend
     * Alert the next time this friend leaves or settles at a location
   * Settings
-    * Reporting Frequency (every 3 minutes)
+    * Reporting Frequency (every [15,10,5,3,2,1] minutes)
     * Logged in as username
     * Start on boot Y/N
     * Stop reporting when battery is below (15%)
