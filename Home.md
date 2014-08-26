@@ -12,7 +12,9 @@
 
 ### Screens
   * Activity Log
+    * [date/age] [activity] [synced w/ server]
   * Map
+    * OpenStreet map
   * Friends
     * Add friend
     * Alert the next time this friend leaves or settles at a location
