@@ -14,19 +14,20 @@
   * Activity Log
     * [date/age] [activity] [synced w/ server]
   * Map
-    * OpenStreet map
+    * OpenStreetMap
   * Friends
     * Add friend
     * Alert the next time this friend leaves or settles at a location
   * Settings
     * Reporting Frequency (every 3 minutes)
-    * Authentication (username)
-    * Start on boot
+    * Logged in as username
+    * Start on boot Y/N
     * Stop reporting when battery is below (15%)
     * Advanced
       * api url (wss://)
     * Sensors
       * Use GPS
-      * Use Android Cell tower and/or Wifi
-      * Use Custom wifi (geomena, mozilla locations)
+      * Use Android Cell tower location
+      * Use Android wifi location
+      * Use 3rd party wifi location (geomena, mozilla locations)
   * Widget On/Off
