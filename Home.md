@@ -7,6 +7,7 @@
   * friend icon scaling for hires phones
   * WebSocket SSL
   * sync lists (of fences, friends, etc)
+  * Homescreen Widget User X status
 
 ## Rebuild (April 2014)
 
@@ -31,5 +32,4 @@
       * Use Android wifi location
       * Use 3rd party wifi location (geomena, mozilla locations)
   * Homescreen Widget On/Off
-  * Homescreen Widget User X status
 
