@@ -30,4 +30,6 @@
       * Use Android Cell tower location
       * Use Android wifi location
       * Use 3rd party wifi location (geomena, mozilla locations)
-  * Widget On/Off
+  * Homescreen Widget On/Off
+  * Homescreen Widget User X status
+
