@@ -1,13 +1,14 @@
 ## Roadmap
+  * receive push messages (notices)
+  * sync lists (of fences, friends, etc)
+  * Homescreen Widget User X status
+
+## Rebuild (September 2014)
+  * WebSocket SSL
   * larger variety of messages sent to server
     * config change
     * wifi scan
     * app background start / stop
-  * receive push messages (notices)
-  * friend icon scaling for hires phones
-  * WebSocket SSL
-  * sync lists (of fences, friends, etc)
-  * Homescreen Widget User X status
 
 ## Rebuild (April 2014)
 
