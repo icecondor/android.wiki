@@ -1,5 +1,11 @@
 ## Roadmap
   * receive push messages (notices)
+  * optionally use g+ identity
+  * 2 app keep-alive
+  * config: section [Messages]
+    * connection lost/gain 
+    * cell data in/out 
+    * wifi in/out
   * sync lists (of fences, friends, etc)
   * Homescreen Widget User X status
 
