@@ -14,6 +14,7 @@
   * selectable message generation (location updates; everything else)
   * http push, grpc
   * auth key update
+  * Activity log ui animation/reimagining
 
 ## Rebuild (September 2014)
   * WebSocket SSL
