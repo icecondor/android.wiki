@@ -8,6 +8,7 @@
     * wifi in/out
   * sync lists (of fences, friends, etc)
   * Homescreen Widget User X status
+  * accelerometer idle mode
 
 ## Update (March 2015)
   * selectable message generation (location updates; everything else)
