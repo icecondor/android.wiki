@@ -9,6 +9,11 @@
   * sync lists (of fences, friends, etc)
   * Homescreen Widget User X status
 
+## Update (March 2015)
+  * selectable message generation (location updates; everything else)
+  * http push, grpc
+  * auth key update
+
 ## Rebuild (September 2014)
   * WebSocket SSL
   * larger variety of messages sent to server
