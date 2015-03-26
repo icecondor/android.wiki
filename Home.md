@@ -4,16 +4,17 @@
   * 2 app keep-alive
   * config: section [Messages]
     * connection lost/gain 
-    * cell data in/out 
-    * wifi in/out
+    * cell data service in/out 
+    * wifi service in/out
   * sync lists (of fences, friends, etc)
+  * config dump
   * Homescreen Widget User X status
-  * accelerometer idle mode
+  * accelerometer un-idle detection, phone wake un-idle detection
+  * auth key update
 
 ## Update (March 2015)
   * selectable message generation (location updates; everything else)
   * http push, grpc
-  * auth key update
   * Activity log ui animation/reimagining
 
 ## Rebuild (September 2014)
