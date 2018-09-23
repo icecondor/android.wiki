@@ -1,4 +1,5 @@
-  * In Settings app
+In the Android Settings app:
+
   * press Apps & notifications
   * press Special App Access
   * press Battery Optimization
